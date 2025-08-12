@@ -1,0 +1,210 @@
+body{
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 30px;
+  
+}
+.cantainer-navbar{
+    width: 100%;
+    height: 60px;
+background-color: #000;
+display: flex;
+align-items: center;
+/* ; */
+
+}
+.cantainer2-navbar{
+    width: 800px;
+    height: 60px;
+    background: rgb(0, 0, 0);
+    margin-left: 290px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.cantainer2-navbar > a{
+color: rgb(255, 255, 255);
+font-size: small;
+margin-left: 70px;
+margin-top: 20px;
+text-decoration: none;
+}
+ .cantainer2-navbar > a:hover{
+    text-decoration: underline;
+ }
+.search-nav{
+     border: 0.2px solid rgb(255, 255, 255);
+     margin-left: 200px;
+     border-top: 0;
+     border-left: 0;
+     border-right: 0;
+     background-color: #000;
+     
+}.search-nav:active{
+    color: aquamarine;
+    border: red solid 1px;
+}
+
+.serch-icon{
+    color: aliceblue;
+}
+.main-cantainer{
+    height: 500px;
+    width: 1200px;
+    background: #ffffff;
+    margin-left: 250px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.inner-main-cnatainer{
+  height: 500px;
+ width: 380px;
+ background: #000000;
+ overflow: hidden;
+
+}
+.inner-main-cnatainer > img:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+
+}
+.cards{
+    width: 100%;
+    height:400px ;
+    background-color: #ffffff;
+    display: flex;
+ 
+}
+.crd1{
+    width: 300px;
+    height: 350px;
+    background-color: #dad2d234;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  overflow: hidden;
+    padding-left:-5px;
+
+    
+}
+.crd1:hover{
+    background: url(https://www.casio.com/content/dam/casio/product-info/locales/id/id/timepiece/product/watch/D/DW/DW5/DW-5600BB-1/assets/DW-5600BB-1_Seq2.jpg.transform/main-visual-pc/image.jpg);
+    
+}
+.crd1:hover .avoid{
+    display: none;
+}
+.crd2{
+    width: 300px;
+    height: 350px;
+    background-color: #d9d3d340;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding-left:-5px;
+
+    
+}
+.crd2:hover{
+    background: url(https://www.casio.com/content/dam/casio/product-info/locales/id/id/timepiece/product/watch/D/DW/DW5/DW-5600BB-1/assets/DW-5600BB-1_Seq4.jpg.transform/main-visual-pc/image.jpg);
+    
+}
+.crd2:hover .avoid{
+    display: none;
+}
+.crd3{
+    width: 300px;
+    height: 350px;
+    background-color: #d3caca40;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding-left:-5px;
+
+    
+}
+.crd3:hover{
+    background: url(https://www.casio.com/content/dam/casio/product-info/locales/id/id/timepiece/product/watch/G/GX/GX5/GX-56BB-1/assets/GX-56BB-1_model001.jpg.transform/main-visual-pc/image.jpg);
+    
+}
+.crd3:hover .avoid{
+    display: none;
+}
+.crd4 ,.crd5{
+    width: 300px;
+    height: 350px;
+    background-color: #d4cece40;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding-left:-5px;
+
+    
+}
+.crd4:hover{
+    background: url(https://www.casio.com/content/dam/casio/product-info/locales/id/id/timepiece/product/watch/D/DW/DW5/DW-5600BB-1/assets/DW-5600BB-1_Seq6.jpg.transform/main-visual-pc/image.jpg);
+    
+}
+.crd4:hover .avoid{
+    display: none;
+}
+.crd5:hover{
+    background: url(https://www.casio.com/content/dam/casio/product-info/locales/id/id/timepiece/product/watch/D/DW/DW5/DW-5600BB-1/assets/DW-5600BB-1_Seq7.jpg.transform/main-visual-pc/image.jpg);
+    
+}
+.crd5:hover .avoid{
+    display: none;
+}
+.last-canatainer{
+    width: 100%;
+    height: 500px;
+    background: #ffffff;
+    display: flex;
+
+}
+
+.crddd{
+width: 300px;
+height: 300px;
+background-color: rgba(237, 245, 245, 0.492);
+margin-left: 100px;
+margin-top: 40px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+
+}
+.footer{
+width: 100%;
+height: 250px;
+background-color: #000;
+display: flex;
+/* padding-left: 500px; */
+
+
+}
+.inner-footer{
+    width: 200px;
+    height:200px;
+    background: #000000;
+    margin-left: 100px;
+    margin-top: 40px;
+    color: #ffffff;
+    
+}
+.footer2{
+width: 100%;
+height: 80px;
+background-color: black;
+display: flex;
+}
